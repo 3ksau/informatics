@@ -1,0 +1,366 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Arial',sans-serif;
+    background-color: #0f0f16;
+    color: #fff;
+}
+header{
+    display: flex;
+    top: 0;
+    left: 0;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #000;
+    position: fixed;
+}
+.logo{
+    font-weight: bold;
+    font-size: 20px;
+}
+.nav ul{
+list-style: none;
+display: flex;
+gap: 30px; 
+}
+.nav a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.nav a:hover{
+    color: #aaa;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+}
+.hero-image img{
+width: 350px;
+border-radius: 5px;
+}
+.hero-text{
+    max-width: 600px;
+    margin-left: 60px;
+}
+.hero-text h1{
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.hero-text .highlight {
+    color: #aaa;
+    font-weight: bold;
+}
+.hero-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #ccc;
+}
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+h2 {
+    color: #fff;
+    font-size: 32px;
+    margin-bottom: 60px;
+}
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #999;
+}
+.jobs {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.job{
+    flex: 1;
+    text-align: left;
+}
+.job-number {
+    font-size: 48px;
+    font-weight: bold;
+    color: #a0a8b5;
+    margin-bottom: 20px;
+}
+.job h3{
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+.job p {
+    font-size: 14px;
+    line-height: 1.6;
+    columns: #aaa;
+}
+.google{
+    color: #34a853;
+}
+.facebook{
+    color: #1877f2;
+}
+.dribble{
+    color: #ea4c89;
+}
+.section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 50px;
+}
+.text{
+    flex: 1;
+}
+.text h2{
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #555;
+}
+.text p{
+    font-size: 16px;
+line-height: 1.6;
+margin-bottom: 30px;
+color: #555;
+}
+.text a{
+    font-size: 16px;
+    color: #000;
+    text-decoration: none;
+    border-bottom: 1px solid #000;
+    transition: 0.3ms;
+}
+.text a:hover {
+    color: #555;
+    border-color: #555;
+}
+.image{
+    flex: 1;
+}
+.image img{
+    width: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+}
+.skills {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    .skills-header {
+      display: flex;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .skills-text {
+      flex: 1;
+    }
+
+    .skills-text h2 {
+      font-size: 40px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .skills-text p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #aaa;
+    }
+
+    .skills-grid {
+      flex: 2;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+    }
+
+    .skill {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .skill h3 {
+      font-size: 20px;
+      margin: 0;
+      font-weight: bold;
+    }
+
+    .skill p {
+      font-size: 14px;
+      color: #aaa;
+      line-height: 1.6;
+    }
+
+    .icons {
+      font-size: 30px;
+      color: #6b5dfc; /* фиолетовые иконки */
+    }
+
+    /* нижние плашки */
+    .partners {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 80px;
+      padding: 20px 0;
+      gap: 10px;
+    }
+
+    .partner {
+      flex: 1;
+      text-align: center;
+      background: #111;
+      padding: 20px;
+      color: #bbb;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .col-simple img{
+        display: block;
+        width: 100%;
+        max-width: 360px;
+        height: auto;
+        margin-bottom: 24px;
+    }
+    .contact {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 20px;
+      display: flex;
+      gap: 60px;
+    }
+
+    .contact-text {
+      flex: 1;
+    }
+
+    .contact-text h2 {
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .contact-text p {
+      font-size: 16px;
+      color: #aaa;
+      line-height: 1.6;
+    }
+
+    .contact-form {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-form label {
+      font-size: 14px;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 15px;
+      background-color: #111122;
+      border: none;
+      border-radius: 4px;
+      color: #fff;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .contact-form textarea {
+      resize: none;
+      min-height: 120px;
+    }
+
+    .contact-form button {
+      background-color: #5a30f5;
+      color: #fff;
+      border: none;
+      padding: 18px;
+      font-size: 16px;
+      font-weight: bold;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #4420c5;
+    }
+    footer {
+      background-color: #111118;
+      padding: 40px 80px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-left {
+      max-width: 250px;
+    }
+
+    .footer-left h2 {
+      font-size: 28px;
+      font-weight: bold;
+      color: #fff;
+      margin: 0 0 20px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .social-icons a {
+      color: #fff;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .footer-right {
+      display: flex;
+      gap: 80px;
+    }
+
+    .footer-right ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-right ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-right ul li a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 40px;
+      color: #888;
+    }
